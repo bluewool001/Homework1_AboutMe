@@ -1,0 +1,20 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Homework1_AboutMe.MainWindow"
+        Title="Портфолио: Свечников Глеб">
+    <StackPanel  Width="300">
+        <TextBlock Text="Глеб" FontSize="40" FontWeight="Bold" HorizontalAlignment="Center"/>
+        <TextBlock Text="Студент 1 курса, люблю C# и котиков"  FontSize="20" TextWrapping="Wrap" />
+        <TextBlock Name="HiddenText"  Text="Еще я люблю игры"  FontSize="20" TextWrapping="Wrap" IsVisible="False"/>
+        <Button Name="Button1" Content="Показать текст" Click="ShowText"/>
+
+        <StackPanel>
+            <Button Name="Button2" Content="Выход" Click="Exit" HorizontalAlignment="Left"/>
+        </StackPanel>
+
+    </StackPanel>
+        
+</Window>
